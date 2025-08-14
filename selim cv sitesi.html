@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Selim Uzun | Müzisyen & Oyun Müzikleri</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Sacramento&display=swap');
+
+body {
+  margin:0;
+  font-family: 'Orbitron', sans-serif;
+  color:white;
+  overflow-x:hidden;
+  background: linear-gradient(135deg,#0b0f2e,#3a0ca3);
+}
+body::before {
+  content:"";
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background:radial-gradient(circle at center,#3a0ca3 0%,#0b0f2e 70%);
+  z-index:-2;
+  animation: pulse 10s infinite alternate;
+}
+@keyframes pulse {
+  0%{transform:scale(1);}
+  50%{transform:scale(1.02);}
+  100%{transform:scale(1);}
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.hero h1{
+  font-family:'Sacramento',cursive;
+  font-size:4rem;
+  color:#ff00ff;
+  text-shadow:0 0 10px #ff00ff,0 0 20px #d000ff;
+  margin:0;
+  animation: neon 1.5s ease-in-out infinite alternate;
+}
+@keyframes neon{
+  from{text-shadow:0 0 10px #ff00ff,0 0 20px #d000ff;}
+  to{text-shadow:0 0 20px #ff77ff,0 0 40px #ff00ff;}
+}
+.hero p{
+  font-size:1.2rem;
+  margin:10px 0;
+}
+
+/* Baş şarkı efekti */
+.featured-music{
+  margin:30px 0;
+  padding:10px;
+  border:2px solid #ff00ff;
+  border-radius:12px;
+  animation: slide 3s infinite alternate;
+}
+@keyframes slide{
+  0%{transform:translateX(-10px);}
+  50%{transform:translateX(10px);}
+  100%{transform:translateX(-10px);}
+}
+.featured-music iframe{
+  width:90%;
+  max-width:600px;
+  height:200px;
+  border-radius:10px;
+}
+
+/* Buton */
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 20px;
+  background:#d000ff;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+  transition:0.3s;
+}
+.btn:hover{
+  background:#ff00ff;
+  box-shadow:0 0 15px #ff00ff;
+}
+
+/* Bölümler */
+section{
+  padding:60px 20px;
+}
+h2{
+  font-size:2rem;
+  margin-bottom:20px;
+  color:#ff77ff;
+  text-shadow:0 0 5px #d000ff;
+}
+
+/* Portföy Kartları */
+.projects-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+}
+.project-card{
+  background:rgba(255,255,255,0.05);
+  border-radius:10px;
+  padding:15px;
+  width:270px;
+  text-align:center;
+  transition:0.3s;
+}
+.project-card:hover{
+  background:rgba(255,0,255,0.1);
+  transform:translateY(-5px);
+}
+.project-card h3{
+  margin:10px 0 5px 0;
+  color:#ff77ff;
+}
+.project-card p{
+  font-size:0.9rem;
+  margin-bottom:10px;
+}
+.project-card iframe{
+  border-radius:8px;
+  margin-bottom:10px;
+  width:100%;
+  height:150px;
+}
+
+/* FOOTER */
+footer{
+  background:rgba(0,0,0,0.3);
+  padding:20px;
+  font-size:0.9rem;
+  text-align:center;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<h1>Abdullah Selim Uzun</h1>
+<p>Gitarist • Multi-Enstrümantalist • Oyun Müziği Yapımcısı</p>
+
+<!-- Featured Music -->
+<div class="featured-music">
+  <iframe src="https://www.youtube.com/embed/L9y8tN4_PzM" frameborder="0" allowfullscreen></iframe>
+</div>
+
+</header>
+
+<!-- HAKKINDA -->
+<section class="about">
+<h2>Hakkımda</h2>
+<p>Merhaba ismim abudllah selim 18 yaşındayım. 10 senedir gitar çalıyorum ve 4 senedir şarkı besteliyorum. Müzik hayatımda 4 farklı enstrüman daha öğrenerek kendime yeni şeyler kattım. Birçok ekiple çalıştım ve kendimi geliştirdim. Şu anda Team Forget-Me-Not ekibinin üyesiyim ve müziklerini, seslerini ben yapıyorum. Ekibimizle bir çok etkinliğe katıldık ve güzel başarılar elde ettik. Yaptığım her eserde kendimi geliştirip bir şeyler katıyorum ve gelişim göstermeye devam ediyorum. FL Studio kullanarak BDM, Elektronik, Lofi, Enstrümantal ve Game Theme tarzlarında projeler üretiyorum. Freelance çalışmalara da devam ediyorum ve müziği bir ifade biçimi olarak hayatımın merkezine koyuyorum.</p>
+</section>
+
+<!-- PORTFÖY -->
+<section class="portfolio">
+<h2>Portföy</h2>
+<div class="projects-grid">
+  <div class="project-card">
+    <iframe src="https://www.youtube.com/embed/yAV7ZEzqiWI" frameborder="0" allowfullscreen></iframe>
+    <h3>Müzik 1</h3>
+    <p>Oyun veya proje için hazırlanmış örnek müzik.</p>
+    <a href="https://www.youtube.com/watch?v=yAV7ZEzqiWI" target="_blank" class="btn">🎥 İzle</a>
+  </div>
+  <div class="project-card">
+    <iframe src="https://www.youtube.com/embed/9yoossVyHC0" frameborder="0" allowfullscreen></iframe>
+    <h3>Müzik 2</h3>
+    <p>Oyun veya proje için hazırlanmış örnek müzik.</p>
+    <a href="https://youtu.be/9yoossVyHC0" target="_blank" class="btn">🎥 İzle</a>
+  </div>
+  <div class="project-card">
+    <iframe src="https://www.youtube.com/embed/_-Xo9EDZG04" frameborder="0" allowfullscreen></iframe>
+    <h3>Müzik 3</h3>
+    <p>Oyun veya proje için hazırlanmış örnek müzik.</p>
+    <a href="https://www.youtube.com/watch?v=_-Xo9EDZG04" target="_blank" class="btn">🎥 İzle</a>
+  </div>
+</div>
+<a href="https://www.youtube.com/channel/UCWP3610xOQnQhJobuyOekCQ" class="btn" target="_blank">🎥 YouTube Kanalım</a>
+</section>
+
+<!-- İLETİŞİM -->
+<section class="contact">
+<h2>İletişim</h2>
+<p>📧 a.selimuzun6@gmail.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2025 Abdullah Selim Uzun. Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
